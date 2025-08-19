@@ -1,0 +1,15 @@
+---
+receivers:
+
+processors:
+  batch:
+    timeout: 10s
+
+exporters:
+
+service:
+  pipelines:
+    metrics:
+      receivers: []
+      processors: [batch]
+      exporters: []
